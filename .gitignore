@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# AI development files
+AGENTS.md
+ai_docs/
+src/skills/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
